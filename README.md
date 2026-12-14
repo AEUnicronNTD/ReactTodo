@@ -4,7 +4,7 @@ REACT - ToDo
 主要用來練習react 組件與JSX編寫。
 
 ##  預覽
-https://aeunicronntd.github.io/React-TodoList/
+https://aeunicronntd.github.io/ReactTodo/
 
 ##  使用技術
 - HTML
